@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; /* Cleaner font for tech look */
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('your-background-image.jpg') no-repeat; /* Replace with your image link */
+    background-size: cover;
+    background-position: center;
+}
+
+.wrapper {
+    width: 420px;
+    background: rgba(255, 255, 255, 0.05); /* Transparent glass effect */
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px); /* Smooth background blur */
+    color: #fff;
+    border-radius: 12px;
+    padding: 30px 40px;
+}
+
+.wrapper h1 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 25px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.15); /* Light filled style */
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.input-box input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.remember-fogot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+}
+
+.remember-fogot label input {
+    accent-color: #fff;
+    margin-right: 4px;
+}
+
+.remember-fogot a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.remember-fogot a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+
+.register-link {
+    font-size: 14.5px;
+    text-align: center;
+    margin: 20px 0 0;
+}
+
+.register-link p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover {
+    text-decoration: underline;
+}
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background:url(D.avif);
+    background-size: cover;
+    background-position: center;
+}
+.wrapper {
+    width: 520px;
+    background: transparent;
+    border:2px solid rgba(255,  255,  255, .2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 10 rgba(0,  0,  0, .10);
+    color:#fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+.wrapper h1 {
+    font-size: 36px;
+    text-align:center; 
+ }
+ .wrapper .input-box {
+    width: 100%;
+    height: 50px;
+   
+    margin: 30px 0;
+ }
+ .input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border:none;
+    outline:none;
+    border:2px solid rgba(255,  255,  255, .2);
+    border-radius: 40px;
+    font: size 16px;
+    color: #fff ;
+    padding: 20px 45px 20px 20px; 
+ }
+ .input-box input::placeholder {
+    color:#fff
+ }
+ .wrapper .remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: -15px 0 15px ;
+}
+.remember-forgot label input{
+    accent-color: #fff;
+    margin-right: 3px;
+
+}
+.remember-forgot a{
+color:#fff;
+text-decoration: none;
+
+}
+.remember-forgot a :hover{
+    text-decoration: underline;
+
+
+}
+.wrapper .btn {
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border:none ;
+    outline:none ;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0,  0,  0, .1);
+    cursor:pointer;
+    font-size: 16px;
+    color:#333;
+    font-width: 600;
+
+}
+.wrapper .register-link{
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+
+
+}
+.register-link p a{
+    color:#fff;
+    text-decoration: none;
+    font-weight: 600;
+
+}
+.register-link p a :hover{
+    text-decoration: underline;
+
+
+}
+
